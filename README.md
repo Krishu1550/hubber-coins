@@ -14,11 +14,12 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ScreenShot 
+<img width="1876" height="1061" alt="Screenshot 2025-11-20 175531" src="https://github.com/user-attachments/assets/364449a0-e551-48a0-9924-98c739bd48dc" />
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+<img width="1918" height="1017" alt="Screenshot 2025-11-20 175504" src="https://github.com/user-attachments/assets/40b9789f-ef80-419c-822c-c2572b0a1965" />
+
 
 ## Learn More
 
